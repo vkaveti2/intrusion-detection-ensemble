@@ -1,0 +1,104 @@
+{
+  "files": 8,
+  "raw_rows": 2830743,
+  "raw_columns_incl_label": 79,
+  "duplicate_column_present": true,
+  "duplicate_column_identical_to_original": true,
+  "rows_with_inf": 2867,
+  "rows_with_nan_before_inf_replacement": 1358,
+  "rows_with_inf_but_no_nan": 1509,
+  "rows_removed_inf_or_nan": 2867,
+  "rows_after_inf_nan_removal": 2827876,
+  "rows_removed_duplicates": 307078,
+  "rows_final": 2520798,
+  "rows_removed_total": 309945,
+  "share_removed": 0.10949245480780134,
+  "features_final": 77,
+  "raw_by_file": {
+    "Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv": 225745,
+    "Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv": 286467,
+    "Friday-WorkingHours-Morning.pcap_ISCX.csv": 191033,
+    "Monday-WorkingHours.pcap_ISCX.csv": 529918,
+    "Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv": 288602,
+    "Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv": 170366,
+    "Tuesday-WorkingHours.pcap_ISCX.csv": 445909,
+    "Wednesday-workingHours.pcap_ISCX.csv": 692703
+  },
+  "by_class": {
+    "BENIGN": {
+      "raw": 2273097,
+      "after_inf_nan": 2271320,
+      "final": 2095057
+    },
+    "Bot": {
+      "raw": 1966,
+      "after_inf_nan": 1956,
+      "final": 1948
+    },
+    "DDoS": {
+      "raw": 128027,
+      "after_inf_nan": 128025,
+      "final": 128014
+    },
+    "DoS GoldenEye": {
+      "raw": 10293,
+      "after_inf_nan": 10293,
+      "final": 10286
+    },
+    "DoS Hulk": {
+      "raw": 231073,
+      "after_inf_nan": 230124,
+      "final": 172846
+    },
+    "DoS Slowhttptest": {
+      "raw": 5499,
+      "after_inf_nan": 5499,
+      "final": 5228
+    },
+    "DoS slowloris": {
+      "raw": 5796,
+      "after_inf_nan": 5796,
+      "final": 5385
+    },
+    "FTP-Patator": {
+      "raw": 7938,
+      "after_inf_nan": 7935,
+      "final": 5931
+    },
+    "Heartbleed": {
+      "raw": 11,
+      "after_inf_nan": 11,
+      "final": 11
+    },
+    "Infiltration": {
+      "raw": 36,
+      "after_inf_nan": 36,
+      "final": 36
+    },
+    "PortScan": {
+      "raw": 158930,
+      "after_inf_nan": 158804,
+      "final": 90694
+    },
+    "SSH-Patator": {
+      "raw": 5897,
+      "after_inf_nan": 5897,
+      "final": 3219
+    },
+    "Web Attack \ufffd Brute Force": {
+      "raw": 1507,
+      "after_inf_nan": 1507,
+      "final": 1470
+    },
+    "Web Attack \ufffd Sql Injection": {
+      "raw": 21,
+      "after_inf_nan": 21,
+      "final": 21
+    },
+    "Web Attack \ufffd XSS": {
+      "raw": 652,
+      "after_inf_nan": 652,
+      "final": 652
+    }
+  }
+}

@@ -1,8 +1,8 @@
 """
 check_terminology.py — fail if a retired term appears in a thesis-facing file (docs/00_terminology.md).
 
-Scans docs/*.md (except the historical records listed in HISTORICAL), the top-level summarizer and
-plot scripts, and the live scripts in code/. Prints every offending line and exits 1, so it can
+Scans docs/*.md (except the historical records listed in HISTORICAL), the thesis text in chapters/*.md,
+the top-level summarizer and plot scripts, and the live scripts in code/. Prints every offending line and exits 1, so it can
 run before each commit or before pasting text into the thesis.
 
 Checked:
@@ -33,12 +33,16 @@ SCRIPT_DIRS = [ROOT, os.path.join(ROOT, "code")]
 
 
 def targets():
-    docs = os.path.join(ROOT, "docs")
-    for dirpath, dirs, files in os.walk(docs):
-        dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
-        for f in sorted(files):
-            if f.endswith(".md") and f not in HISTORICAL:
-                yield os.path.join(dirpath, f)
+    # docs/ and the thesis text in chapters/ (including chapters/_templates, the source of the generated Chapter 5)
+    for top in ("docs", "chapters"):
+        base = os.path.join(ROOT, top)
+        if not os.path.isdir(base):
+            continue
+        for dirpath, dirs, files in os.walk(base):
+            dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
+            for f in sorted(files):
+                if f.endswith(".md") and f not in HISTORICAL:
+                    yield os.path.join(dirpath, f)
     for d in SCRIPT_DIRS:
         for f in sorted(os.listdir(d)):
             if f.endswith(".py") and f not in SKIP_FILES:

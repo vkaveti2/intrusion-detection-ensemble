@@ -1,7 +1,6 @@
 # Thesis documentation
 
-*Intrusion Detection: Evaluating Adversarial Resilience and Convergence
-Dynamics of Multi-Model Ensemble Systems on Edge Hardware*
+*Intrusion Detection: Evaluating Adversarial Resilience of Multi-Model Ensemble Systems Against Reinforcement-Learning Attackers*
 
 **Start with `00_terminology.md`, then `14_methodology.md` and `15_results.md` (the chapter drafts).** Documents 01-06 describe the first pipeline and are kept as the diagnostic that motivated the corrected protocol; each carries a banner. `PROJECT_LOG.txt` is the dated record of every run, problem and fix behind them.
 
@@ -84,3 +83,20 @@ LABEL=my-host caffeinate -dims ./code/run_benchmark_local.sh && ids_env/bin/pyth
 ./code/package_benchmark.sh               # folder to run the benchmark on another machine
 ids_env/bin/python code/check_terminology.py
 ```
+
+## Checks and analyses behind the thesis numbers
+
+Each script reads generated results and writes the file named in its first line; none of them trains or evaluates a detector or an agent. Run from `code/` with `../ids_env/bin/python`.
+
+| Script | Output | Needs |
+|---|---|---|
+| `central_finding.py` | `central_finding.md`, `.csv`: the 184 paired comparisons, order statistics, diversity | tracked results only |
+| `convergence_check.py` | `convergence_check.md`, `.json`: training-curve measures (post-freeze, exploratory) | tracked results only |
+| `cnn_batch_check.py` | `cnn_batch_check.json`: CNN latency at batch size 1 against larger batches | the CNN model files |
+| `cleaning_counts.py` | `cleaning_counts.json`: rows removed at each cleaning step, by class | `code/data/*.csv` (Kaggle copy of CIC-IDS2017, not in the repository) |
+| `dataset_facts.py` | `dataset_facts.json`: payload and flag statistics of the scan flows | the cleaned-data cache (`python splits.py build`) |
+| `group_structure.py` | `group_structure.json`: groups of near-identical flows and detector decisions by group | the cleaned-data cache and the frozen protocol |
+| `port_effect.py` | `port_effect.json`: detection with recorded and with simulator ports | the frozen protocol |
+| `validate_flow_arithmetic.py` | `flow_arithmetic_check.json`: the payload arithmetic against every single-exchange flow | the cleaned-data cache |
+
+The random-forest models (about 134 MB each) and the raw CSV files are not in the repository. `model_manifest.csv` lists the hashes of the forests, and the data come from the public Kaggle copy named in the thesis.

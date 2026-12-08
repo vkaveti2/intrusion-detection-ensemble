@@ -1,0 +1,47 @@
+{
+  "tolerance": {
+    "rtol": 0.0001,
+    "atol": 0.001
+  },
+  "features_recomputed": [
+    "Total Length of Fwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Flow Bytes/s",
+    "Min Packet Length",
+    "Max Packet Length",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "Average Packet Size",
+    "Avg Fwd Segment Size",
+    "Subflow Fwd Bytes",
+    "act_data_pkt_fwd"
+  ],
+  "probe_flows": {
+    "rows": 89215,
+    "rows_matching_all_15": 89215,
+    "share": 1.0,
+    "mismatching_columns": {}
+  },
+  "all_single_packet_shape_rows": {
+    "rows": 572951,
+    "rows_matching_all_15": 572787,
+    "share": 0.9997137626079717,
+    "mismatching_columns": {
+      "Flow Bytes/s": 164
+    },
+    "max_relative_error": 0.004629629629629629,
+    "mismatching_rows_by_duration_us": {
+      "0": 0,
+      "1 to 2": 4,
+      "above 2": 160
+    }
+  },
+  "rows_with_shape": {
+    "one_forward_one_backward": 572951,
+    "one_forward_no_backward": 0
+  }
+}

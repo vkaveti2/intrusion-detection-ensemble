@@ -37,7 +37,7 @@ Detection-level only: no agent has been run against the masked sets yet. Inferen
 
 ## Inference sensitivity (PSH Flag Count 1 → 0 on padded probes; 1 on benign)
 
-Substantial dependence by the pre-set rule in every hardened set tested (cov1, cov2, v3/cov3). The original (cov0) trees showed no change either way (0.1 pt drop, benign false positives 0.07% to 0.07%), but the attack-side test is uninformative for them: they catch almost no padded probes with PSH intact, so there is nothing to lose. Only their benign result says they do not lean on PSH; whether adversarial training introduced the dependence is therefore suggestive, not shown. `Fwd PSH Flags` had no effect anywhere. The inference test was not run on cov1 model seeds 1–3.
+Substantial dependence by the pre-set rule in every hardened set tested (cov1, cov2, v3/cov3). The original (cov0) trees showed no change either way (0.1 pt drop, benign false positives 0.07% to 0.07%), but the attack-side test is uninformative for them: they catch almost no padded probes with PSH intact, so there is nothing to lose. Only their benign result says they do not lean on PSH; whether adversarial training introduced the dependence is therefore suggestive, not shown. `Fwd PSH Flags` changed detection by 0.0 points in every set. Forcing it to 1 on benign traffic lowered the CNN's false-positive rate by 0.5, 1.1 and 1.2 points in cov0, cov1 and cov3 (3.55% to 2.44% in cov1) and raised it by 0.03 points in cov2; the trees stayed within 0.02 points. The inference test was not run on cov1 model seeds 1–3.
 
 ## Retrained without PSH: padded probes caught, simulator ports
 

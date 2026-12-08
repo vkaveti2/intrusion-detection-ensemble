@@ -1,0 +1,1171 @@
+{
+  "cov0": {
+    "mismatch_check": {
+      "0B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      },
+      "64B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      },
+      "512B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      }
+    },
+    "per_size": {
+      "64B": {
+        "xgboost": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 34,
+          "groups_none_flagged": 38,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 34,
+          "groups_none_flagged": 38,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        }
+      },
+      "128B": {
+        "xgboost": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 31,
+          "groups_none_flagged": 40,
+          "groups_mixed": 1
+        },
+        "unanimous": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 31,
+          "groups_none_flagged": 40,
+          "groups_mixed": 1
+        },
+        "weighted": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        }
+      },
+      "256B": {
+        "xgboost": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        }
+      },
+      "512B": {
+        "xgboost": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 35,
+          "groups_none_flagged": 37,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 35,
+          "groups_none_flagged": 37,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        }
+      }
+    },
+    "model_dir": "cov0",
+    "flows": 13569,
+    "groups": 72,
+    "distinct_vectors_at_64B_excluding_port": 72
+  },
+  "cov1": {
+    "mismatch_check": {
+      "0B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      },
+      "64B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      },
+      "512B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      }
+    },
+    "per_size": {
+      "64B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 43,
+          "groups_none_flagged": 29,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 31,
+          "groups_none_flagged": 41,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 31,
+          "groups_none_flagged": 41,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 43,
+          "groups_none_flagged": 29,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 49,
+          "groups_none_flagged": 21,
+          "groups_mixed": 2
+        }
+      },
+      "128B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 34,
+          "groups_none_flagged": 37,
+          "groups_mixed": 1
+        },
+        "unanimous": {
+          "groups_all_flagged": 34,
+          "groups_none_flagged": 37,
+          "groups_mixed": 1
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      },
+      "256B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 55,
+          "groups_none_flagged": 17,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 55,
+          "groups_none_flagged": 17,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      },
+      "512B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      }
+    },
+    "model_dir": "cov1",
+    "flows": 13569,
+    "groups": 72,
+    "distinct_vectors_at_64B_excluding_port": 72
+  },
+  "cov2": {
+    "mismatch_check": {
+      "0B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      },
+      "64B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      },
+      "512B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      }
+    },
+    "per_size": {
+      "64B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 58,
+          "groups_none_flagged": 12,
+          "groups_mixed": 2
+        },
+        "cnn": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 58,
+          "groups_none_flagged": 12,
+          "groups_mixed": 2
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      },
+      "128B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 67,
+          "groups_none_flagged": 5,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 67,
+          "groups_none_flagged": 5,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      },
+      "256B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 67,
+          "groups_none_flagged": 5,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 67,
+          "groups_none_flagged": 5,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      },
+      "512B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      }
+    },
+    "model_dir": "cov2",
+    "flows": 13569,
+    "groups": 72,
+    "distinct_vectors_at_64B_excluding_port": 72
+  },
+  "cov3": {
+    "mismatch_check": {
+      "0B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      },
+      "64B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      },
+      "512B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      }
+    },
+    "per_size": {
+      "64B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      },
+      "128B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      },
+      "256B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      },
+      "512B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      }
+    },
+    "model_dir": "cov3",
+    "flows": 13569,
+    "groups": 72,
+    "distinct_vectors_at_64B_excluding_port": 72
+  },
+  "cov1_ms1": {
+    "mismatch_check": {
+      "0B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      },
+      "64B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      },
+      "512B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      }
+    },
+    "per_size": {
+      "64B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 56,
+          "groups_none_flagged": 15,
+          "groups_mixed": 1
+        },
+        "cnn": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 56,
+          "groups_none_flagged": 15,
+          "groups_mixed": 1
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 65,
+          "groups_none_flagged": 7,
+          "groups_mixed": 0
+        }
+      },
+      "128B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 33,
+          "groups_none_flagged": 37,
+          "groups_mixed": 2
+        },
+        "unanimous": {
+          "groups_all_flagged": 33,
+          "groups_none_flagged": 37,
+          "groups_mixed": 2
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      },
+      "256B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 66,
+          "groups_none_flagged": 6,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 66,
+          "groups_none_flagged": 6,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      },
+      "512B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      }
+    },
+    "model_dir": "cov1_ms1",
+    "flows": 13569,
+    "groups": 72,
+    "distinct_vectors_at_64B_excluding_port": 72
+  },
+  "cov1_ms2": {
+    "mismatch_check": {
+      "0B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      },
+      "64B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      },
+      "512B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      }
+    },
+    "per_size": {
+      "64B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 48,
+          "groups_none_flagged": 11,
+          "groups_mixed": 13
+        },
+        "cnn": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 48,
+          "groups_none_flagged": 11,
+          "groups_mixed": 13
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 66,
+          "groups_none_flagged": 5,
+          "groups_mixed": 1
+        }
+      },
+      "128B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 26,
+          "groups_none_flagged": 46,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 26,
+          "groups_none_flagged": 46,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      },
+      "256B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 66,
+          "groups_none_flagged": 6,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 66,
+          "groups_none_flagged": 6,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      },
+      "512B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      }
+    },
+    "model_dir": "cov1_ms2",
+    "flows": 13569,
+    "groups": 72,
+    "distinct_vectors_at_64B_excluding_port": 72
+  },
+  "cov1_ms3": {
+    "mismatch_check": {
+      "0B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      },
+      "64B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      },
+      "512B": {
+        "flows_differing_from_first_flow_of_group_excluding_port": 0
+      }
+    },
+    "per_size": {
+      "64B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 62,
+          "groups_none_flagged": 9,
+          "groups_mixed": 1
+        },
+        "cnn": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 0,
+          "groups_none_flagged": 72,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 62,
+          "groups_none_flagged": 9,
+          "groups_mixed": 1
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 69,
+          "groups_none_flagged": 1,
+          "groups_mixed": 2
+        }
+      },
+      "128B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 1,
+          "groups_none_flagged": 71,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 1,
+          "groups_none_flagged": 71,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      },
+      "256B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 6,
+          "groups_none_flagged": 66,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 6,
+          "groups_none_flagged": 66,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      },
+      "512B": {
+        "xgboost": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "rf": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "cnn": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "unanimous": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "majority": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "any": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        },
+        "weighted": {
+          "groups_all_flagged": 72,
+          "groups_none_flagged": 0,
+          "groups_mixed": 0
+        }
+      }
+    },
+    "model_dir": "cov1_ms3",
+    "flows": 13569,
+    "groups": 72,
+    "distinct_vectors_at_64B_excluding_port": 72
+  }
+}

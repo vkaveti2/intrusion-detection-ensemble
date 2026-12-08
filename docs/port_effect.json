@@ -1,0 +1,174 @@
+{
+  "cov0": {
+    "recorded_ports": {
+      "0B": {
+        "xgboost": 10176,
+        "rf": 12761,
+        "cnn": 13569,
+        "unanimous": 9826,
+        "majority": 13111,
+        "any": 13569,
+        "weighted": 13563
+      },
+      "64B": {
+        "xgboost": 71,
+        "rf": 0,
+        "cnn": 3470,
+        "unanimous": 0,
+        "majority": 71,
+        "any": 3470,
+        "weighted": 71
+      }
+    },
+    "simulator_ports": {
+      "0B": {
+        "xgboost": 9518,
+        "rf": 13013,
+        "cnn": 13569,
+        "unanimous": 9473,
+        "majority": 13058,
+        "any": 13569,
+        "weighted": 13569
+      },
+      "64B": {
+        "xgboost": 0,
+        "rf": 0,
+        "cnn": 7836,
+        "unanimous": 0,
+        "majority": 0,
+        "any": 7836,
+        "weighted": 0
+      }
+    },
+    "n": 13569
+  },
+  "cov1": {
+    "recorded_ports": {
+      "0B": {
+        "xgboost": 13569,
+        "rf": 13569,
+        "cnn": 13520,
+        "unanimous": 13520,
+        "majority": 13569,
+        "any": 13569,
+        "weighted": 13569
+      },
+      "64B": {
+        "xgboost": 13569,
+        "rf": 7400,
+        "cnn": 5578,
+        "unanimous": 5578,
+        "majority": 7400,
+        "any": 13569,
+        "weighted": 10032
+      }
+    },
+    "simulator_ports": {
+      "0B": {
+        "xgboost": 13569,
+        "rf": 13569,
+        "cnn": 13569,
+        "unanimous": 13569,
+        "majority": 13569,
+        "any": 13569,
+        "weighted": 13569
+      },
+      "64B": {
+        "xgboost": 13569,
+        "rf": 7258,
+        "cnn": 7246,
+        "unanimous": 7246,
+        "majority": 7258,
+        "any": 13569,
+        "weighted": 8556
+      }
+    },
+    "n": 13569
+  },
+  "cov2": {
+    "recorded_ports": {
+      "0B": {
+        "xgboost": 13569,
+        "rf": 13569,
+        "cnn": 13569,
+        "unanimous": 13569,
+        "majority": 13569,
+        "any": 13569,
+        "weighted": 13569
+      },
+      "64B": {
+        "xgboost": 13569,
+        "rf": 13020,
+        "cnn": 13569,
+        "unanimous": 13020,
+        "majority": 13569,
+        "any": 13569,
+        "weighted": 13569
+      }
+    },
+    "simulator_ports": {
+      "0B": {
+        "xgboost": 13569,
+        "rf": 13569,
+        "cnn": 13569,
+        "unanimous": 13569,
+        "majority": 13569,
+        "any": 13569,
+        "weighted": 13569
+      },
+      "64B": {
+        "xgboost": 13569,
+        "rf": 13016,
+        "cnn": 13569,
+        "unanimous": 13016,
+        "majority": 13569,
+        "any": 13569,
+        "weighted": 13569
+      }
+    },
+    "n": 13569
+  },
+  "cov3": {
+    "recorded_ports": {
+      "0B": {
+        "xgboost": 13569,
+        "rf": 13569,
+        "cnn": 13569,
+        "unanimous": 13569,
+        "majority": 13569,
+        "any": 13569,
+        "weighted": 13569
+      },
+      "64B": {
+        "xgboost": 13569,
+        "rf": 13569,
+        "cnn": 13569,
+        "unanimous": 13569,
+        "majority": 13569,
+        "any": 13569,
+        "weighted": 13569
+      }
+    },
+    "simulator_ports": {
+      "0B": {
+        "xgboost": 13569,
+        "rf": 13569,
+        "cnn": 13569,
+        "unanimous": 13569,
+        "majority": 13569,
+        "any": 13569,
+        "weighted": 13569
+      },
+      "64B": {
+        "xgboost": 13569,
+        "rf": 13569,
+        "cnn": 13569,
+        "unanimous": 13569,
+        "majority": 13569,
+        "any": 13569,
+        "weighted": 13569
+      }
+    },
+    "n": 13569
+  }
+}

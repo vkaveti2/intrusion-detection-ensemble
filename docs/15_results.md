@@ -82,7 +82,7 @@ So, in this simulation, the attacker's problem reduces to choosing among five pa
 
 ## 4.7 The PSH diagnostic
 
-Before the corrected protocol, hardened detectors appeared robust at every payload size. Setting `PSH Flag Count` to 0 on padded probes collapsed detection in every hardened set, and forcing it to 1 on benign traffic raised false alarms (for example cov1 XGBoost, 0.07% to 2.4%); `Fwd PSH Flags` had no effect (`09_psh_diagnostic_design.md`). Retraining without the column kept full hardening intact and removed the apparent transfer of partial hardening for RF and the CNN. The PSH-visible results are kept only as this diagnostic comparison; whether adversarial training introduced the dependence is suggestive, not shown.
+Before the corrected protocol, hardened detectors appeared robust at every payload size. Setting `PSH Flag Count` to 0 on padded probes collapsed detection in every hardened set, and forcing it to 1 on benign traffic raised false alarms (for example cov1 XGBoost, 0.07% to 2.4%); `Fwd PSH Flags` changed detection by 0.0 points; forcing it to 1 left the trees' false-positive rates within 0.02 points and lowered the CNN's by up to 1.2 points in three of four sets (`09_psh_diagnostic_design.md`). Retraining without the column kept full hardening intact and removed the apparent transfer of partial hardening for RF and the CNN. The PSH-visible results are kept only as this diagnostic comparison; whether adversarial training introduced the dependence is suggestive, not shown.
 
 ## 4.8 CNN band rotation
 
@@ -96,7 +96,7 @@ On the development machine (Apple M5 Max, single-threaded, batch size 1, inferen
 
 1. Against detectors hardened on padded probes, the strongest observed standalone comparator (XGBoost) was as hard to evade as any ensemble rule, at lower cost, in every set tested.
 2. Majority and weighted voting were the best-behaved ensemble rules on clean traffic and under full hardening, but under partial hardening their robustness depended on which members covered which sizes and varied with the detector's training run.
-3. `Any` matched XGBoost's robustness with the highest recall but about 48 times the false alarms; unanimous was the least robust, inheriting its weakest member's blind sizes.
+3. `Any` matched XGBoost's robustness with the highest recall but 34.9 to 59.5 times the false alarms (48.4 in cov3); unanimous was the least robust, inheriting its weakest member's blind sizes.
 4. A trained agent added nothing over the best fixed payload in this simulation, and observing flow features did not help it.
 5. Conclusions about edge-device cost wait on measurements from an edge device.
 

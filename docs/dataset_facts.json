@@ -1,0 +1,160 @@
+{
+  "rows": 2520798,
+  "features": 77,
+  "classes": 15,
+  "benign": {
+    "rows": 2095057,
+    "share": 0.831108640993844
+  },
+  "attack": {
+    "rows": 425741,
+    "share": 0.16889135900615598
+  },
+  "portscan_rows": 90694,
+  "single_probe_portscan": {
+    "rows": 89215,
+    "share_of_portscan": 0.9836924162568638
+  },
+  "single_packet_shape_rows": {
+    "all": 572951,
+    "portscan_probe": 89215,
+    "benign": 482444,
+    "other_attack": 1292
+  },
+  "forward_payload_bytes": {
+    "portscan_rows_at_most_2": {
+      "k": 90067,
+      "n": 90694,
+      "share": 0.9930866429973317
+    },
+    "benign_rows_more_than_2": {
+      "k": 1822871,
+      "n": 2095057,
+      "share": 0.8700818163897212
+    },
+    "benign_median": 68.0,
+    "probe_value_counts": {
+      "0": 44711,
+      "2": 44503,
+      "48": 1
+    }
+  },
+  "probe_flows": {
+    "forward_packets": [
+      1.0
+    ],
+    "backward_packets": [
+      1.0
+    ],
+    "backward_bytes": {
+      "0": 4,
+      "6": 89210,
+      "48": 1
+    },
+    "median_duration_us": 49.0,
+    "p5_duration_us": 11.0,
+    "p95_duration_us": 93.0,
+    "distinct_destination_ports": 995,
+    "init_win_forward_values": {
+      "29200": 44674,
+      "1024": 44503,
+      "64240": 33,
+      "253": 3,
+      "-1": 1
+    },
+    "init_win_forward_in_29200_or_1024": {
+      "k": 89177,
+      "n": 89215,
+      "share": 0.9995740626576248
+    },
+    "payload_by_window": {
+      "payload_0_window_29200": 44674,
+      "payload_0_window_1024": 0,
+      "payload_2_window_29200": 0,
+      "payload_2_window_1024": 44503
+    },
+    "flag_counts_equal_1": {
+      "SYN Flag Count": 0,
+      "FIN Flag Count": 0,
+      "RST Flag Count": 0,
+      "ACK Flag Count": 4,
+      "PSH Flag Count": 89210,
+      "URG Flag Count": 4
+    }
+  },
+  "psh_flag_count_equals_1": {
+    "benign": {
+      "k": 561171,
+      "n": 2095057,
+      "share": 0.26785476481069487
+    },
+    "portscan": {
+      "k": 90626,
+      "n": 90694,
+      "share": 0.9992502260347983
+    },
+    "other_attack": {
+      "k": 98414,
+      "n": 335047,
+      "share": 0.2937319241778019
+    },
+    "single_probe_portscan": {
+      "k": 89210,
+      "n": 89215,
+      "share": 0.9999439556128453
+    }
+  },
+  "init_win_forward_in_29200_or_1024": {
+    "benign": {
+      "k": 237014,
+      "n": 2095057,
+      "share": 0.1131300962217257
+    },
+    "single_probe_portscan": {
+      "k": 89177,
+      "n": 89215,
+      "share": 0.9995740626576248
+    },
+    "portscan": {
+      "k": 90593,
+      "n": 90694,
+      "share": 0.998886365139921
+    }
+  },
+  "max_payload_used_in_hardening_bytes": 1460,
+  "benign_single_exchange": {
+    "rows": 482444,
+    "payload_at_most_2": {
+      "k": 137526,
+      "n": 482444,
+      "share": 0.2850610640820489
+    },
+    "psh_equals_1": {
+      "k": 2186,
+      "n": 482444,
+      "share": 0.00453109583702979
+    },
+    "window_29200_or_1024": {
+      "k": 3621,
+      "n": 482444,
+      "share": 0.007505534321081825
+    }
+  },
+  "payload_at_most_2": {
+    "benign": {
+      "k": 272186,
+      "n": 2095057,
+      "share": 0.12991818361027885
+    },
+    "portscan": {
+      "k": 90067,
+      "n": 90694,
+      "share": 0.9930866429973317
+    },
+    "single_probe_portscan": {
+      "k": 89214,
+      "n": 89215,
+      "share": 0.9999887911225691
+    }
+  }
+}

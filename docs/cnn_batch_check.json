@@ -1,0 +1,49 @@
+{
+  "torch": "2.8.0",
+  "threads": 1,
+  "mkldnn_available": false,
+  "rows": [
+    {
+      "batch": 1,
+      "ms_per_batch": 0.08321763833333329,
+      "us_per_flow": 83.2176383333333,
+      "flows_per_s": 12016.683242012221,
+      "per_flow_cost_relative_to_batch_1": 1.0
+    },
+    {
+      "batch": 4,
+      "ms_per_batch": 0.16016777999999937,
+      "us_per_flow": 40.04194499999984,
+      "flows_per_s": 24973.811836562985,
+      "per_flow_cost_relative_to_batch_1": 0.48117136945907313
+    },
+    {
+      "batch": 16,
+      "ms_per_batch": 20.547088972972972,
+      "us_per_flow": 1284.1930608108107,
+      "flows_per_s": 778.69911504476,
+      "per_flow_cost_relative_to_batch_1": 15.43174123335365
+    },
+    {
+      "batch": 64,
+      "ms_per_batch": 80.86447677777778,
+      "us_per_flow": 1263.5074496527777,
+      "flows_per_s": 791.44764858712,
+      "per_flow_cost_relative_to_batch_1": 15.183168796400134
+    },
+    {
+      "batch": 256,
+      "ms_per_batch": 344.5790696666666,
+      "us_per_flow": 1346.0119908854165,
+      "flows_per_s": 742.9354320552469,
+      "per_flow_cost_relative_to_batch_1": 16.17459973442029
+    },
+    {
+      "batch": 1024,
+      "ms_per_batch": 1486.6122639999996,
+      "us_per_flow": 1451.7697890624997,
+      "flows_per_s": 688.8144439524146,
+      "per_flow_cost_relative_to_batch_1": 17.445457695486958
+    }
+  ]
+}

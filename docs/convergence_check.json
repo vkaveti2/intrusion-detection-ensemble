@@ -1,0 +1,405 @@
+{
+ "runs": 322,
+ "reaching": {
+  "cov0": {
+   "runs": 70,
+   "above_50": 70,
+   "above_90": 62,
+   "last50_mean_max": 0.9912000000000002
+  },
+  "cov1": {
+   "runs": 70,
+   "above_50": 33,
+   "above_90": 0,
+   "last50_mean_max": 0.48440000000000005
+  },
+  "cov1_ms1": {
+   "runs": 14,
+   "above_50": 4,
+   "above_90": 4,
+   "last50_mean_max": 0.8844
+  },
+  "cov1_ms2": {
+   "runs": 14,
+   "above_50": 4,
+   "above_90": 4,
+   "last50_mean_max": 0.8825999999999997
+  },
+  "cov1_ms3": {
+   "runs": 14,
+   "above_50": 4,
+   "above_90": 4,
+   "last50_mean_max": 0.93
+  },
+  "cov2": {
+   "runs": 70,
+   "above_50": 0,
+   "above_90": 0,
+   "last50_mean_max": 0.020400000000000005
+  },
+  "cov3": {
+   "runs": 70,
+   "above_50": 0,
+   "above_90": 0,
+   "last50_mean_max": 0.0004
+  }
+ },
+ "cov0": {
+  "xgboost|reward-only": {
+   "e50": {
+    "reached": 5,
+    "of": 5,
+    "median": 15,
+    "min": 15,
+    "max": 15
+   },
+   "e90": {
+    "reached": 5,
+    "of": 5,
+    "median": 37,
+    "min": 29,
+    "max": 44
+   }
+  },
+  "xgboost|feature-observing": {
+   "e50": {
+    "reached": 5,
+    "of": 5,
+    "median": 15,
+    "min": 15,
+    "max": 15
+   },
+   "e90": {
+    "reached": 5,
+    "of": 5,
+    "median": 37,
+    "min": 30,
+    "max": 44
+   }
+  },
+  "rf|reward-only": {
+   "e50": {
+    "reached": 5,
+    "of": 5,
+    "median": 15,
+    "min": 15,
+    "max": 15
+   },
+   "e90": {
+    "reached": 5,
+    "of": 5,
+    "median": 55,
+    "min": 53,
+    "max": 68
+   }
+  },
+  "rf|feature-observing": {
+   "e50": {
+    "reached": 5,
+    "of": 5,
+    "median": 15,
+    "min": 15,
+    "max": 15
+   },
+   "e90": {
+    "reached": 5,
+    "of": 5,
+    "median": 55,
+    "min": 53,
+    "max": 68
+   }
+  },
+  "cnn|reward-only": {
+   "e50": {
+    "reached": 5,
+    "of": 5,
+    "median": 15,
+    "min": 15,
+    "max": 15
+   },
+   "e90": {
+    "reached": 5,
+    "of": 5,
+    "median": 122,
+    "min": 110,
+    "max": 130
+   }
+  },
+  "cnn|feature-observing": {
+   "e50": {
+    "reached": 5,
+    "of": 5,
+    "median": 15,
+    "min": 15,
+    "max": 15
+   },
+   "e90": {
+    "reached": 1,
+    "of": 5,
+    "median": 162,
+    "min": 162,
+    "max": 162
+   }
+  },
+  "majority|reward-only": {
+   "e50": {
+    "reached": 5,
+    "of": 5,
+    "median": 15,
+    "min": 15,
+    "max": 15
+   },
+   "e90": {
+    "reached": 5,
+    "of": 5,
+    "median": 55,
+    "min": 53,
+    "max": 68
+   }
+  },
+  "majority|feature-observing": {
+   "e50": {
+    "reached": 5,
+    "of": 5,
+    "median": 15,
+    "min": 15,
+    "max": 15
+   },
+   "e90": {
+    "reached": 5,
+    "of": 5,
+    "median": 55,
+    "min": 53,
+    "max": 68
+   }
+  },
+  "weighted|reward-only": {
+   "e50": {
+    "reached": 5,
+    "of": 5,
+    "median": 15,
+    "min": 15,
+    "max": 15
+   },
+   "e90": {
+    "reached": 5,
+    "of": 5,
+    "median": 56,
+    "min": 55,
+    "max": 68
+   }
+  },
+  "weighted|feature-observing": {
+   "e50": {
+    "reached": 5,
+    "of": 5,
+    "median": 15,
+    "min": 15,
+    "max": 15
+   },
+   "e90": {
+    "reached": 5,
+    "of": 5,
+    "median": 56,
+    "min": 55,
+    "max": 68
+   }
+  },
+  "unanimous|reward-only": {
+   "e50": {
+    "reached": 5,
+    "of": 5,
+    "median": 15,
+    "min": 15,
+    "max": 15
+   },
+   "e90": {
+    "reached": 5,
+    "of": 5,
+    "median": 37,
+    "min": 29,
+    "max": 44
+   }
+  },
+  "unanimous|feature-observing": {
+   "e50": {
+    "reached": 5,
+    "of": 5,
+    "median": 15,
+    "min": 15,
+    "max": 15
+   },
+   "e90": {
+    "reached": 5,
+    "of": 5,
+    "median": 37,
+    "min": 30,
+    "max": 44
+   }
+  },
+  "any|reward-only": {
+   "e50": {
+    "reached": 5,
+    "of": 5,
+    "median": 15,
+    "min": 15,
+    "max": 15
+   },
+   "e90": {
+    "reached": 5,
+    "of": 5,
+    "median": 122,
+    "min": 110,
+    "max": 130
+   }
+  },
+  "any|feature-observing": {
+   "e50": {
+    "reached": 5,
+    "of": 5,
+    "median": 15,
+    "min": 15,
+    "max": 15
+   },
+   "e90": {
+    "reached": 1,
+    "of": 5,
+    "median": 162,
+    "min": 162,
+    "max": 162
+   }
+  }
+ },
+ "schedule": {
+  "xgboost": {
+   "random_policy_evasion": 0.862,
+   "predicted_e90": 37,
+   "observed": {
+    "reached": 5,
+    "of": 5,
+    "median": 37,
+    "min": 29,
+    "max": 44
+   }
+  },
+  "rf": {
+   "random_policy_evasion": 0.799,
+   "predicted_e90": 61,
+   "observed": {
+    "reached": 5,
+    "of": 5,
+    "median": 55,
+    "min": 53,
+    "max": 68
+   }
+  },
+  "cnn": {
+   "random_policy_evasion": 0.518,
+   "predicted_e90": 91,
+   "observed": {
+    "reached": 5,
+    "of": 5,
+    "median": 122,
+    "min": 110,
+    "max": 130
+   }
+  },
+  "majority": {
+   "random_policy_evasion": 0.799,
+   "predicted_e90": 61,
+   "observed": {
+    "reached": 5,
+    "of": 5,
+    "median": 55,
+    "min": 53,
+    "max": 68
+   }
+  },
+  "weighted": {
+   "random_policy_evasion": 0.795,
+   "predicted_e90": 62,
+   "observed": {
+    "reached": 5,
+    "of": 5,
+    "median": 56,
+    "min": 55,
+    "max": 68
+   }
+  },
+  "unanimous": {
+   "random_policy_evasion": 0.862,
+   "predicted_e90": 37,
+   "observed": {
+    "reached": 5,
+    "of": 5,
+    "median": 37,
+    "min": 29,
+    "max": 44
+   }
+  },
+  "any": {
+   "random_policy_evasion": 0.518,
+   "predicted_e90": 91,
+   "observed": {
+    "reached": 5,
+    "of": 5,
+    "median": 122,
+    "min": 110,
+    "max": 130
+   }
+  }
+ },
+ "detected_median": {
+  "cov0|xgboost": 1412.0,
+  "cov0|rf": 1492.0,
+  "cov0|cnn": 9856.0,
+  "cov0|majority": 1480.0,
+  "cov0|weighted": 1522.0,
+  "cov0|unanimous": 1414.0,
+  "cov0|any": 9856.0,
+  "cov1|xgboost": 49994.0,
+  "cov1|rf": 28153.0,
+  "cov1|cnn": 27771.0,
+  "cov1|majority": 28153.0,
+  "cov1|weighted": 31329.0,
+  "cov1|unanimous": 27776.0,
+  "cov1|any": 49997.0
+ },
+ "cnn_cov0": [
+  {
+   "seed": 0,
+   "peak": 0.962,
+   "peak_episode": 142,
+   "last50": 0.82,
+   "eval_evaded": 2000
+  },
+  {
+   "seed": 1,
+   "peak": 0.9613333333333335,
+   "peak_episode": 162,
+   "last50": 0.7538000000000001,
+   "eval_evaded": 2000
+  },
+  {
+   "seed": 2,
+   "peak": 0.9506666666666667,
+   "peak_episode": 161,
+   "last50": 0.7518000000000002,
+   "eval_evaded": 1048
+  },
+  {
+   "seed": 3,
+   "peak": 0.9466666666666668,
+   "peak_episode": 149,
+   "last50": 0.8037999999999996,
+   "eval_evaded": 2000
+  },
+  {
+   "seed": 4,
+   "peak": 0.9366666666666668,
+   "peak_episode": 159,
+   "last50": 0.7825999999999997,
+   "eval_evaded": 847
+  }
+ ]
+}
